@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Optional: small reset so the app fills the screen */
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}

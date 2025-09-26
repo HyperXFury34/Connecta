@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Early theme application to avoid flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('cap_theme');
+          var wantsDark = saved ? saved === 'dark'
+                                : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (wantsDark) document.documentElement.classList.add('dark');
+          else document.documentElement.classList.remove('dark');
+        } catch (e) {}
+      })();
+      // Prevent showing a stale page when using the back/forward cache
+      window.addEventListener('pageshow', function (e) { if (e.persisted) location.reload(); });
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ConnectAPro</title>
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  </head>
+  <body class="bg-white dark:bg-gray-950">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

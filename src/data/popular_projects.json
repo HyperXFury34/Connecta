@@ -1,0 +1,8 @@
+[
+  { "slug": "kitchen-remodel", "title": "Kitchen Remodel", "img": "/assets/projects/kitchen.jpg" },
+  { "slug": "roof-replacement", "title": "Roof Replacement", "img": "/assets/projects/roof.jpg" },
+  { "slug": "hvac-tuneup", "title": "HVAC Tune-up", "img": "/assets/projects/hvac.jpg" },
+  { "slug": "panel-upgrade", "title": "Panel Upgrade", "img": "/assets/projects/panel.jpg" },
+  { "slug": "bathroom-refresh", "title": "Bathroom Refresh", "img": "/assets/projects/bath.jpg" },
+  { "slug": "gutter-install", "title": "Gutter Install", "img": "/assets/projects/gutter.jpg" }
+]

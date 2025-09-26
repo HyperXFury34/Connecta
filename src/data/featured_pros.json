@@ -1,0 +1,5 @@
+[
+  { "id": "oak-iron", "name": "Oak & Iron Remodeling", "tags": "Kitchen, Bath, Additions", "img": "/assets/featured/oak-iron.jpg" },
+  { "id": "toppeak", "name": "TopPeak Roofing", "tags": "Replacement, Repair, Gutters", "img": "/assets/featured/toppeak.jpg" },
+  { "id": "brightvolt", "name": "BrightVolt Electric", "tags": "Panels, EV, Lighting", "img": "/assets/featured/brightvolt.jpg" }
+]
